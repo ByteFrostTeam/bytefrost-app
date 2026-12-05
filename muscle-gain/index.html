@@ -131,15 +131,15 @@ h1, h2, h3 { letter-spacing: -0.035em; line-height: 1.04; font-weight: 800; }
 
 /* Screens rail */
 .rail {
-  display: flex; gap: 18px; overflow-x: auto; padding: 4px 24px 28px;
+  display: flex; align-items: flex-start; gap: 18px; overflow-x: auto; padding: 4px 24px 28px;
   scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch;
 }
 .rail::-webkit-scrollbar { display: none; }
 .rail img {
-  flex: 0 0 auto; width: min(68vw, 290px); border-radius: 24px;
+  flex: 0 0 auto; width: min(68vw, 290px); height: auto; aspect-ratio: 660 / 1434; border-radius: 24px;
   border: 1px solid var(--line); scroll-snap-align: center;
 }
-.rail .pair { display: flex; flex: 0 0 auto; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); scroll-snap-align: center; }
+.rail .pair { display: flex; align-items: flex-start; flex: 0 0 auto; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); scroll-snap-align: center; }
 .rail .pair img { border: 0; border-radius: 0; scroll-snap-align: none; }
 .rail-pad { flex: 0 0 max(0px, calc((100vw - 1160px) / 2)); }
 
